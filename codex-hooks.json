@@ -1,0 +1,89 @@
+{
+  "description": "Shows the Codex status on the keyboard's OLED.",
+  "hooks": {
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "/path/to/agent-status/.venv/bin/python /path/to/agent-status/agent_status.py hook --client codex",
+            "commandWindows": "C:\\Tools\\agent-status\\.venv\\Scripts\\python.exe C:\\Tools\\agent-status\\agent_status.py hook --client codex",
+            "timeout": 5
+          }
+        ]
+      }
+    ],
+    "PermissionRequest": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "/path/to/agent-status/.venv/bin/python /path/to/agent-status/agent_status.py hook --client codex",
+            "commandWindows": "C:\\Tools\\agent-status\\.venv\\Scripts\\python.exe C:\\Tools\\agent-status\\agent_status.py hook --client codex",
+            "timeout": 5
+          }
+        ]
+      }
+    ],
+    "PostToolUse": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "/path/to/agent-status/.venv/bin/python /path/to/agent-status/agent_status.py hook --client codex",
+            "commandWindows": "C:\\Tools\\agent-status\\.venv\\Scripts\\python.exe C:\\Tools\\agent-status\\agent_status.py hook --client codex",
+            "timeout": 5
+          }
+        ]
+      }
+    ],
+    "SubagentStop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "/path/to/agent-status/.venv/bin/python /path/to/agent-status/agent_status.py hook --client codex",
+            "commandWindows": "C:\\Tools\\agent-status\\.venv\\Scripts\\python.exe C:\\Tools\\agent-status\\agent_status.py hook --client codex",
+            "timeout": 5
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "/path/to/agent-status/.venv/bin/python /path/to/agent-status/agent_status.py hook --client codex",
+            "commandWindows": "C:\\Tools\\agent-status\\.venv\\Scripts\\python.exe C:\\Tools\\agent-status\\agent_status.py hook --client codex",
+            "timeout": 5
+          }
+        ]
+      }
+    ],
+    "Interrupt": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "/path/to/agent-status/.venv/bin/python /path/to/agent-status/agent_status.py hook --client codex",
+            "commandWindows": "C:\\Tools\\agent-status\\.venv\\Scripts\\python.exe C:\\Tools\\agent-status\\agent_status.py hook --client codex",
+            "timeout": 3
+          }
+        ]
+      }
+    ],
+    "SessionEnd": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "/path/to/agent-status/.venv/bin/python /path/to/agent-status/agent_status.py hook --client codex",
+            "commandWindows": "C:\\Tools\\agent-status\\.venv\\Scripts\\python.exe C:\\Tools\\agent-status\\agent_status.py hook --client codex",
+            "timeout": 3
+          }
+        ]
+      }
+    ]
+  }
+}

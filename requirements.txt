@@ -1,0 +1,2 @@
+# Not "hid": that is a different package with the same module name.
+hidapi==0.16.0
